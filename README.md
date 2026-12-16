@@ -64,6 +64,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0020-valid-parentheses) |
+| [0225-implement-stack-using-queues](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0225-implement-stack-using-queues) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -72,4 +73,12 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0088-merge-sorted-array) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
