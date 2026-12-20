@@ -56,6 +56,7 @@
 | [0009-palindrome-number](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0070-climbing-stairs) |
 ## Newton's Method
 |  |
 | ------- |
@@ -85,4 +86,12 @@
 |  |
 | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/1757-recyclable-and-low-fat-products) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
