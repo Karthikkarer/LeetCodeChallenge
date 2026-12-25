@@ -16,6 +16,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0567-permutation-in-string) |
 ## String
 |  |
 | ------- |
@@ -23,11 +24,13 @@
 | [0020-valid-parentheses](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [1768-merge-strings-alternately](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/1768-merge-strings-alternately) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0567-permutation-in-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -36,6 +39,7 @@
 | [0088-merge-sorted-array](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0344-reverse-string) |
+| [0567-permutation-in-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [1768-merge-strings-alternately](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/1768-merge-strings-alternately) |
 ## Linked List
 |  |
