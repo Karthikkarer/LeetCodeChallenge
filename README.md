@@ -22,6 +22,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0567-permutation-in-string) |
@@ -62,6 +63,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0009-palindrome-number) |
+| [0043-multiply-strings](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0043-multiply-strings) |
 | [0066-plus-one](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0070-climbing-stairs) |
@@ -106,4 +108,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0070-climbing-stairs) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
