@@ -112,4 +112,16 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0043-multiply-strings) |
+## Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
