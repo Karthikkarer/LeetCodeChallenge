@@ -11,11 +11,13 @@
 | [0066-plus-one](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0217-contains-duplicate](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0567-permutation-in-string](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0567-permutation-in-string) |
 ## String
 |  |
@@ -86,6 +88,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Karthikkarer/LeetCodeChallenge/tree/master/0217-contains-duplicate) |
 ## Design
 |  |
 | ------- |
